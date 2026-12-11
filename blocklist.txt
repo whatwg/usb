@@ -49,6 +49,7 @@
 1050:0410
 
 10c4:8acf  # U2F Zero
+1209:f1d2  # RS-Key security key
 18d1:5026  # Titan
 1a44:00bb  # VASCO
 1d50:60fc  # OnlyKey
