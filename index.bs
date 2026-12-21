@@ -2428,8 +2428,8 @@ slots</a> described in the following table:
 
 ### Constructors ### {#usbendpoint-constructors}
 
-<div algorithm="endpointNumber constructor">
-    The <dfn constructor for=endpointNumber>endpointNumber(|alternate|, |endpointNumber|, |direction|)</dfn>
+<div algorithm="USBEndpoint constructor">
+    The <dfn constructor for=USBEndpoint>USBEndpoint(|alternate|, |endpointNumber|, |direction|)</dfn>
     constructor MUST, when called, perform the following steps:
     1. Set <a>this</a>.{{USBEndpoint/[[alternateInterface]]}} to |alternate|.
     1. Set |endpointAddress| to <code>|endpointNumber| | 0x80</code>
