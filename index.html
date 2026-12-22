@@ -4,9 +4,9 @@
   <title>WebUSB API</title>
   <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
-  <meta content="Bikeshed version 88d7408cd, updated Thu Dec 10 22:35:56 2026 +0000" name="generator">
+  <meta content="Bikeshed version 72f7cb655, updated Mon Dec 21 23:24:34 2026 +0000" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="09e4dfa69e91de39e8829c418989505bcd0cc535" name="revision">
+  <meta content="57092dde7bbaa8a0b1449b269c1bbd324e940ce8" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -962,7 +962,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
   <div class="head">
    <h1 class="no-ref p-name" id="title">WebUSB API</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-12-21">21 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-22">22 December 2026</time></p>
    <div data-fill-with="spec-metadata">
     <dl>
      <dt>This version:
@@ -3944,7 +3944,7 @@ enum <dfn class="dfn-paneled idl-code" data-dfn-type="enum" data-export id="enum
   <a class="idl-code" data-link-type="extended-attribute" href="https://webidl.spec.whatwg.org/#SecureContext" id="ref-for-SecureContext①④">SecureContext</a>
 ]
 interface <dfn class="dfn-paneled idl-code" data-dfn-type="interface" data-export id="usbendpoint"><code>USBEndpoint</code></dfn> {
-  <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint" data-dfn-type="constructor" data-export data-lt="USBEndpoint(alternate, endpointNumber, direction)|constructor(alternate, endpointNumber, direction)" id="dom-usbendpoint-usbendpoint"><code>constructor</code></dfn>(<a data-link-type="idl-name" href="#usbalternateinterface" id="ref-for-usbalternateinterface⑨">USBAlternateInterface</a> <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint/USBEndpoint(alternate, endpointNumber, direction), USBEndpoint/constructor(alternate, endpointNumber, direction)" data-dfn-type="argument" data-export id="dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate"><code>alternate</code></dfn>, <a class="idl-code" data-link-type="interface" href="https://webidl.spec.whatwg.org/#idl-octet" id="ref-for-idl-octet④⑧">octet</a> <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint/USBEndpoint(alternate, endpointNumber, direction), USBEndpoint/constructor(alternate, endpointNumber, direction)" data-dfn-type="argument" data-export id="dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber"><code>endpointNumber</code></dfn>, <a data-link-type="idl-name" href="#enumdef-usbdirection" id="ref-for-enumdef-usbdirection②">USBDirection</a> <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint/USBEndpoint(alternate, endpointNumber, direction), USBEndpoint/constructor(alternate, endpointNumber, direction)" data-dfn-type="argument" data-export id="dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction"><code>direction</code></dfn>);
+  <a class="idl-code" data-link-type="constructor" href="#dom-usbendpoint-usbendpoint" id="ref-for-dom-usbendpoint-usbendpoint①">constructor</a>(<a data-link-type="idl-name" href="#usbalternateinterface" id="ref-for-usbalternateinterface⑨">USBAlternateInterface</a> <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint/USBEndpoint(alternate, endpointNumber, direction), USBEndpoint/constructor(alternate, endpointNumber, direction)" data-dfn-type="argument" data-export id="dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate"><code>alternate</code></dfn>, <a class="idl-code" data-link-type="interface" href="https://webidl.spec.whatwg.org/#idl-octet" id="ref-for-idl-octet④⑧">octet</a> <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint/USBEndpoint(alternate, endpointNumber, direction), USBEndpoint/constructor(alternate, endpointNumber, direction)" data-dfn-type="argument" data-export id="dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber"><code>endpointNumber</code></dfn>, <a data-link-type="idl-name" href="#enumdef-usbdirection" id="ref-for-enumdef-usbdirection②">USBDirection</a> <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint/USBEndpoint(alternate, endpointNumber, direction), USBEndpoint/constructor(alternate, endpointNumber, direction)" data-dfn-type="argument" data-export id="dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction"><code>direction</code></dfn>);
   readonly attribute <a class="idl-code" data-link-type="interface" href="https://webidl.spec.whatwg.org/#idl-octet" id="ref-for-idl-octet④⑨">octet</a> <a class="idl-code" data-link-type="attribute" href="#dom-usbendpoint-endpointnumber" id="ref-for-dom-usbendpoint-endpointnumber">endpointNumber</a>;
   readonly attribute <a data-link-type="idl-name" href="#enumdef-usbdirection" id="ref-for-enumdef-usbdirection③">USBDirection</a> <a class="idl-code" data-link-type="attribute" href="#dom-usbendpoint-direction" id="ref-for-dom-usbendpoint-direction">direction</a>;
   readonly attribute <a data-link-type="idl-name" href="#enumdef-usbendpointtype" id="ref-for-enumdef-usbendpointtype">USBEndpointType</a> <a class="idl-code" data-link-type="attribute" href="#dom-usbendpoint-type" id="ref-for-dom-usbendpoint-type④">type</a>;
@@ -3999,9 +3999,9 @@ slots</a> described in the following table:</p>
     </ol>
    </div>
    <h4 class="heading settled" data-level="6.6.1" id="usbendpoint-constructors"><span class="secno">6.6.1. </span><span class="content">Constructors</span><a class="self-link" href="#usbendpoint-constructors"></a></h4>
-   <div class="algorithm" data-algorithm="endpointNumber constructor">
+   <div class="algorithm" data-algorithm="USBEndpoint constructor">
     
-    The <dfn class="dfn-paneled idl-code" data-dfn-for="endpointNumber" data-dfn-type="constructor" data-export id="dom-endpointnumber-endpointnumber"><code>endpointNumber(<var>alternate</var>, <var>endpointNumber</var>, <var>direction</var>)</code></dfn>
+    The <dfn class="dfn-paneled idl-code" data-dfn-for="USBEndpoint" data-dfn-type="constructor" data-export data-lt="USBEndpoint(alternate, endpointNumber, direction)|constructor(alternate, endpointNumber, direction)" id="dom-usbendpoint-usbendpoint"><code>USBEndpoint(<var>alternate</var>, <var>endpointNumber</var>, <var>direction</var>)</code></dfn>
     constructor MUST, when called, perform the following steps:
 
     <ol>
@@ -4465,7 +4465,7 @@ parameters in addition to a larger data payload that can be either IN or OUT.</p
     </ul>
    <li><a href="#dom-usbconfiguration-configurationvalue">configurationValue</a><span>, in § 6.3.2</span>
    <li><a href="#connect">connect</a><span>, in § 5.1</span>
-   <li><a href="#dom-usbendpoint-usbendpoint">constructor(alternate, endpointNumber, direction)</a><span>, in § 6.6</span>
+   <li><a href="#dom-usbendpoint-usbendpoint">constructor(alternate, endpointNumber, direction)</a><span>, in § 6.6.1</span>
    <li><a href="#dom-usbinterface-usbinterface">constructor(configuration, interfaceNumber)</a><span>, in § 6.4.1</span>
    <li><a href="#dom-usbconfiguration-usbconfiguration">constructor(device, configurationValue)</a><span>, in § 6.3.1</span>
    <li><a href="#dom-usbalternateinterface-usbalternateinterface">constructor(deviceInterface, alternateSetting)</a><span>, in § 6.5.1</span>
@@ -4535,7 +4535,6 @@ parameters in addition to a larger data payload that can be either IN or OUT.</p
    <li><a href="#dom-usbendpoint-endpointaddress-slot">[[endpointAddress]]</a><span>, in § 6.6</span>
    <li><a href="#endpoint-descriptor">endpoint descriptor</a><span>, in § 9</span>
    <li><a href="#dom-usbendpoint-endpointnumber">endpointNumber</a><span>, in § 6.6.2</span>
-   <li><a href="#dom-endpointnumber-endpointnumber">endpointNumber(alternate, endpointNumber, direction)</a><span>, in § 6.6.1</span>
    <li><a href="#dom-usbalternateinterface-endpoints-slot">[[endpoints]]</a><span>, in § 6.5</span>
    <li><a href="#dom-usbalternateinterface-endpoints">endpoints</a><span>, in § 6.5.2</span>
    <li><a href="#enumerate-all-devices-attached-to-the-system">enumerate all devices attached to the system</a><span>, in § 5</span>
@@ -4686,7 +4685,7 @@ parameters in addition to a larger data payload that can be either IN or OUT.</p
    <li><a href="#dictdef-usbdevicerequestoptions">USBDeviceRequestOptions</a><span>, in § 5</span>
    <li><a href="#enumdef-usbdirection">USBDirection</a><span>, in § 6.6</span>
    <li><a href="#usbendpoint">USBEndpoint</a><span>, in § 6.6</span>
-   <li><a href="#dom-usbendpoint-usbendpoint">USBEndpoint(alternate, endpointNumber, direction)</a><span>, in § 6.6</span>
+   <li><a href="#dom-usbendpoint-usbendpoint">USBEndpoint(alternate, endpointNumber, direction)</a><span>, in § 6.6.1</span>
    <li><a href="#enumdef-usbendpointtype">USBEndpointType</a><span>, in § 6.6</span>
    <li><a href="#usbinterface">USBInterface</a><span>, in § 6.4</span>
    <li><a href="#dom-usbinterface-usbinterface">USBInterface(configuration, interfaceNumber)</a><span>, in § 6.4.1</span>
@@ -5119,7 +5118,7 @@ enum <a href="#enumdef-usbendpointtype"><code>USBEndpointType</code></a> {
   <a class="idl-code" data-link-type="extended-attribute" href="https://webidl.spec.whatwg.org/#SecureContext">SecureContext</a>
 ]
 interface <a href="#usbendpoint"><code>USBEndpoint</code></a> {
-  <a href="#dom-usbendpoint-usbendpoint"><code>constructor</code></a>(<a data-link-type="idl-name" href="#usbalternateinterface">USBAlternateInterface</a> <a href="#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate"><code>alternate</code></a>, <a class="idl-code" data-link-type="interface" href="https://webidl.spec.whatwg.org/#idl-octet">octet</a> <a href="#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber"><code>endpointNumber</code></a>, <a data-link-type="idl-name" href="#enumdef-usbdirection">USBDirection</a> <a href="#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction"><code>direction</code></a>);
+  <a class="idl-code" data-link-type="constructor" href="#dom-usbendpoint-usbendpoint">constructor</a>(<a data-link-type="idl-name" href="#usbalternateinterface">USBAlternateInterface</a> <a href="#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate"><code>alternate</code></a>, <a class="idl-code" data-link-type="interface" href="https://webidl.spec.whatwg.org/#idl-octet">octet</a> <a href="#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber"><code>endpointNumber</code></a>, <a data-link-type="idl-name" href="#enumdef-usbdirection">USBDirection</a> <a href="#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction"><code>direction</code></a>);
   readonly attribute <a class="idl-code" data-link-type="interface" href="https://webidl.spec.whatwg.org/#idl-octet">octet</a> <a class="idl-code" data-link-type="attribute" href="#dom-usbendpoint-endpointnumber">endpointNumber</a>;
   readonly attribute <a data-link-type="idl-name" href="#enumdef-usbdirection">USBDirection</a> <a class="idl-code" data-link-type="attribute" href="#dom-usbendpoint-direction">direction</a>;
   readonly attribute <a data-link-type="idl-name" href="#enumdef-usbendpointtype">USBEndpointType</a> <a class="idl-code" data-link-type="attribute" href="#dom-usbendpoint-type">type</a>;
@@ -5635,7 +5634,6 @@ let dfnPanelData = {
 "dom-allowedusbdevice-productid": {"dfnID":"dom-allowedusbdevice-productid","dfnText":"productId","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-allowedusbdevice-productid"}],"title":"5. Device Enumeration"}],"url":"#dom-allowedusbdevice-productid"},
 "dom-allowedusbdevice-serialnumber": {"dfnID":"dom-allowedusbdevice-serialnumber","dfnText":"serialNumber","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-allowedusbdevice-serialnumber"}],"title":"5. Device Enumeration"},{"refs":[{"id":"ref-for-dom-allowedusbdevice-serialnumber①"}],"title":"5.1. Events"}],"url":"#dom-allowedusbdevice-serialnumber"},
 "dom-allowedusbdevice-vendorid": {"dfnID":"dom-allowedusbdevice-vendorid","dfnText":"vendorId","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-allowedusbdevice-vendorid"}],"title":"5. Device Enumeration"}],"url":"#dom-allowedusbdevice-vendorid"},
-"dom-endpointnumber-endpointnumber": {"dfnID":"dom-endpointnumber-endpointnumber","dfnText":"endpointNumber(alternate, endpointNumber, direction)","external":false,"refSections":[],"url":"#dom-endpointnumber-endpointnumber"},
 "dom-navigator-usb": {"dfnID":"dom-navigator-usb","dfnText":"usb","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigator-usb"},{"id":"ref-for-dom-navigator-usb①"}],"title":"5.1. Events"},{"refs":[{"id":"ref-for-dom-navigator-usb②"}],"title":"8.1. Permissions Policy"}],"url":"#dom-navigator-usb"},
 "dom-permissionname-usb": {"dfnID":"dom-permissionname-usb","dfnText":"\"usb\"","external":false,"refSections":[],"url":"#dom-permissionname-usb"},
 "dom-usb-getdevices": {"dfnID":"dom-usb-getdevices","dfnText":"getDevices()","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-usb-getdevices"},{"id":"ref-for-dom-usb-getdevices①"},{"id":"ref-for-dom-usb-getdevices②"}],"title":"5. Device Enumeration"}],"url":"#dom-usb-getdevices"},
@@ -5749,7 +5747,7 @@ let dfnPanelData = {
 "dom-usbendpoint-endpointnumber": {"dfnID":"dom-usbendpoint-endpointnumber","dfnText":"endpointNumber","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-usbendpoint-endpointnumber"}],"title":"6.6. The USBEndpoint Interface"},{"refs":[{"id":"ref-for-dom-usbendpoint-endpointnumber①"},{"id":"ref-for-dom-usbendpoint-endpointnumber②"}],"title":"6.6.2. Attributes"}],"url":"#dom-usbendpoint-endpointnumber"},
 "dom-usbendpoint-packetsize": {"dfnID":"dom-usbendpoint-packetsize","dfnText":"packetSize","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-usbendpoint-packetsize"}],"title":"6.6. The USBEndpoint Interface"},{"refs":[{"id":"ref-for-dom-usbendpoint-packetsize①"},{"id":"ref-for-dom-usbendpoint-packetsize②"}],"title":"6.6.2. Attributes"}],"url":"#dom-usbendpoint-packetsize"},
 "dom-usbendpoint-type": {"dfnID":"dom-usbendpoint-type","dfnText":"type","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-usbendpoint-type"},{"id":"ref-for-dom-usbendpoint-type①"},{"id":"ref-for-dom-usbendpoint-type②"},{"id":"ref-for-dom-usbendpoint-type③"}],"title":"6.1.2. Methods"},{"refs":[{"id":"ref-for-dom-usbendpoint-type④"}],"title":"6.6. The USBEndpoint Interface"},{"refs":[{"id":"ref-for-dom-usbendpoint-type⑤"},{"id":"ref-for-dom-usbendpoint-type⑥"}],"title":"6.6.2. Attributes"}],"url":"#dom-usbendpoint-type"},
-"dom-usbendpoint-usbendpoint": {"dfnID":"dom-usbendpoint-usbendpoint","dfnText":"constructor","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-usbendpoint-usbendpoint"}],"title":"6.5.1. Constructors"}],"url":"#dom-usbendpoint-usbendpoint"},
+"dom-usbendpoint-usbendpoint": {"dfnID":"dom-usbendpoint-usbendpoint","dfnText":"USBEndpoint(alternate, endpointNumber, direction)","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-usbendpoint-usbendpoint"}],"title":"6.5.1. Constructors"},{"refs":[{"id":"ref-for-dom-usbendpoint-usbendpoint①"}],"title":"6.6. The USBEndpoint Interface"}],"url":"#dom-usbendpoint-usbendpoint"},
 "dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate": {"dfnID":"dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate","dfnText":"alternate","external":false,"refSections":[],"url":"#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-alternate"},
 "dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction": {"dfnID":"dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction","dfnText":"direction","external":false,"refSections":[],"url":"#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-direction"},
 "dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber": {"dfnID":"dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber","dfnText":"endpointNumber","external":false,"refSections":[],"url":"#dom-usbendpoint-usbendpoint-alternate-endpointnumber-direction-endpointnumber"},
