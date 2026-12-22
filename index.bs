@@ -517,7 +517,7 @@ permission to access any devices so the page must first call
       device = await navigator.usb.requestDevice({ filters: [{
           vendorId: 0xABCD,
           classCode: 0xFF, // vendor-specific
-          protocolCode: 0x01
+          subclassCode: 0x01
       }]});
     } catch (err) {
       // No device was selected.
@@ -881,7 +881,7 @@ stalling the endpoint then the error is cleared before continuing,
 
     if (result.<a idl for="USBInTransferResult">status</a> === 'stall') {
       console.warn('Endpoint stalled. Clearing.');
-      await device.<a idl for="USBDevice" data-lt="clearHalt()">clearHalt</a>(1);
+      await device.<a idl for="USBDevice" data-lt="clearHalt()">clearHalt</a>('in', 1);
     }
   }
 </pre>
