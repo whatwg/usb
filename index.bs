@@ -663,8 +663,8 @@ MUST run the following steps:
 1. [=Request permission to use=] the following descriptor,
     <pre highlight="js">
       {
-        name: "usb"
-        filters: <var>options</var>.<a idl for="USBDeviceRequestOptions">filters</a>
+        name: "usb",
+        filters: <var>options</var>.<a idl for="USBDeviceRequestOptions">filters</a>,
         exclusionFilters: <var>options</var>.<a idl for="USBDeviceRequestOptions">exclusionFilters</a>
       }
     </pre>
