@@ -2711,14 +2711,14 @@ number</dfn> is an optional property that is defined if the
 <code>iSerialNumber</code> field of the <a>device descriptor</a> is not equal
 to <code>0</code> and is the <a>string descriptor</a> referred to by that index.
 
-The <dfn>Get Configuration</dfn> is a request to the current device configuration
-value, described in in section 9.4.2 of [[!USB31]].
+The <dfn>Get Configuration</dfn> request returns the current device configuration
+value, as described in section 9.4.2 of [[!USB31]].
 
-The <dfn>Set Descriptor</dfn> is a request to get the descriptor with specified
-Descriptor Type and Descriptor Index, described in in section 9.4.8 of [[!USB31]].
+The <dfn>Set Descriptor</dfn> request writes the descriptor with the specified
+Descriptor Type and Descriptor Index, as described in section 9.4.8 of [[!USB31]].
 
-The <dfn>Get Descriptor</dfn> is a request to get the descriptor with specified
-Descriptor Type and Descriptor Index, described in in section 9.4.3 of [[!USB31]].
+The <dfn>Get Descriptor</dfn> request reads the descriptor with the specified
+Descriptor Type and Descriptor Index, as described in section 9.4.3 of [[!USB31]].
 
 Note: As <a>descriptors</a> of the device stay the same for the most of the time (with
 occasional occurrences of <a>Set Descriptor</a> which might modify the <a>descriptors</a>).
