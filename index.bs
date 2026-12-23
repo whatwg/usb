@@ -663,8 +663,8 @@ MUST run the following steps:
 1. [=Request permission to use=] the following descriptor,
     <pre highlight="js">
       {
-        name: "usb"
-        filters: <var>options</var>.<a idl for="USBDeviceRequestOptions">filters</a>
+        name: "usb",
+        filters: <var>options</var>.<a idl for="USBDeviceRequestOptions">filters</a>,
         exclusionFilters: <var>options</var>.<a idl for="USBDeviceRequestOptions">exclusionFilters</a>
       }
     </pre>
@@ -1252,6 +1252,7 @@ following steps:
     rejected with=] a "{{NotFoundError}}" {{DOMException}}.
 1. If [=this=].{{USBDevice/opened}} is `true` return [=a promise resolved
     with=] `undefined`.
+1. Let |promise| be [=a new promise=].
 1. Run the following steps [=in parallel=].
     1. Perform the necessary platform-specific steps to begin a session with the
         device.
@@ -1278,6 +1279,7 @@ following steps:
 1. Abort all other algorithms currently running against this device and
     [=reject=] their associated promises with an "{{AbortError}}"
     {{DOMException}}.
+1. Let |promise| be [=a new promise=].
 1. Run the following steps [=in parallel=].
     1. Perform the necessary platform-specific steps to release any claimed
         interfaces as if {{USBDevice/releaseInterface(interfaceNumber)}} had
@@ -1328,6 +1330,7 @@ method, when invoked, MUST run the following steps:
     rejected with=] an "{{InvalidStateError}}" {{DOMException}}.
 1. Let |activeConfiguration| be the result of [=finding the current
     configuration=] with [=this=].
+1. Let |promise| be [=a new promise=].
 1. Run the following steps [=in parallel=].
     1. If |activeConfiguration| is not `null`.
         1. [=For each=] |interface| of
@@ -1679,7 +1682,7 @@ The <dfn for=USBDevice method>isochronousTransferIn(|endpointNumber|,
         1. Let |result| be a [=new=] {{USBIsochronousInTransferResult}}.
         1. Let |data| be a [=new=] {{ArrayBuffer}} initialized with |buffer|.
         1. Set |result|.{{USBIsochronousInTransferResult/data}} to a [=new=]
-            {{DataView}} constructed over |buffer|.
+            {{DataView}} constructed over |data|.
         1. For each packet |i| from `0` to <code>|packetLengths|.length - 1</code>:
             1. Let |packet| be a [=new=] {{USBIsochronousInTransferPacket}}.
             1. Let |view| be a [=new=] {{DataView}} over the portion of |data|
@@ -2435,8 +2438,8 @@ slots</a> described in the following table:
     The <dfn constructor for=USBEndpoint>USBEndpoint(|alternate|, |endpointNumber|, |direction|)</dfn>
     constructor MUST, when called, perform the following steps:
     1. Set <a>this</a>.{{USBEndpoint/[[alternateInterface]]}} to |alternate|.
-    1. Set |endpointAddress| to <code>|endpointNumber| | 0x80</code>
-        If |direction| is {{USBDirection/"in"}}, and |endpointNumber| otherwise.
+    1. Let |endpointAddress| be <code>|endpointNumber| | 0x80</code>
+        if |direction| is {{USBDirection/"in"}}, and |endpointNumber| otherwise.
     1. Set <a>this</a>.{{USBEndpoint/[[endpointAddress]]}} to |endpointAddress|.
 </div>
 
@@ -2601,8 +2604,8 @@ defined as follows:
     {{USBPermissionStorage}}, defined as:
     <xmp class="idl">
       dictionary AllowedUSBDevice {
-        required octet vendorId;
-        required octet productId;
+        required unsigned short vendorId;
+        required unsigned short productId;
         DOMString serialNumber;
       };
 
@@ -2714,14 +2717,14 @@ number</dfn> is an optional property that is defined if the
 <code>iSerialNumber</code> field of the <a>device descriptor</a> is not equal
 to <code>0</code> and is the <a>string descriptor</a> referred to by that index.
 
-The <dfn>Get Configuration</dfn> is a request to the current device configuration
-value, described in in section 9.4.2 of [[!USB31]].
+The <dfn>Get Configuration</dfn> request returns the current device configuration
+value, as described in section 9.4.2 of [[!USB31]].
 
-The <dfn>Set Descriptor</dfn> is a request to get the descriptor with specified
-Descriptor Type and Descriptor Index, described in in section 9.4.8 of [[!USB31]].
+The <dfn>Set Descriptor</dfn> request writes the descriptor with the specified
+Descriptor Type and Descriptor Index, as described in section 9.4.8 of [[!USB31]].
 
-The <dfn>Get Descriptor</dfn> is a request to get the descriptor with specified
-Descriptor Type and Descriptor Index, described in in section 9.4.3 of [[!USB31]].
+The <dfn>Get Descriptor</dfn> request reads the descriptor with the specified
+Descriptor Type and Descriptor Index, as described in section 9.4.3 of [[!USB31]].
 
 Note: As <a>descriptors</a> of the device stay the same for the most of the time (with
 occasional occurrences of <a>Set Descriptor</a> which might modify the <a>descriptors</a>).
