@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="11c433d8d1ee286171e02ca6da3b4e0e7a4a4605" name="revision">
+  <meta content="db9723cfc6189ee978e413c34817bd9c31ebf070" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -4008,8 +4008,8 @@ slots</a> described in the following table:</p>
      <li data-md>
       <p>Set <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this⑨④">this</a>.<code class="idl"><a data-link-type="idl" href="#dom-usbendpoint-alternateinterface-slot" id="ref-for-dom-usbendpoint-alternateinterface-slot②">[[alternateInterface]]</a></code> to <var>alternate</var>.</p>
      <li data-md>
-      <p>Set <var>endpointAddress</var> to <code><var>endpointNumber</var> | 0x80</code>
-If <var>direction</var> is <code class="idl"><a data-link-type="idl" href="#dom-usbdirection-in" id="ref-for-dom-usbdirection-in⑤">"in"</a></code>, and <var>endpointNumber</var> otherwise.</p>
+      <p>Let <var>endpointAddress</var> be <code><var>endpointNumber</var> | 0x80</code>
+if <var>direction</var> is <code class="idl"><a data-link-type="idl" href="#dom-usbdirection-in" id="ref-for-dom-usbdirection-in⑤">"in"</a></code>, and <var>endpointNumber</var> otherwise.</p>
      <li data-md>
       <p>Set <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this⑨⑤">this</a>.<code class="idl"><a data-link-type="idl" href="#dom-usbendpoint-endpointaddress-slot" id="ref-for-dom-usbendpoint-endpointaddress-slot②">[[endpointAddress]]</a></code> to <var>endpointAddress</var>.</p>
     </ol>
