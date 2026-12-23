@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="a11cee6507517a7195dc73b66fd34f03820959e7" name="revision">
+  <meta content="2894a7385f38f9e9cfa4a3cb1edc2723c9735b45" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -4310,12 +4310,12 @@ ID</dfn> is assigned by the manufacturer and is stored in the
 number</dfn> is an optional property that is defined if the
 <code>iSerialNumber</code> field of the <a data-link-type="dfn" href="#device-descriptor" id="ref-for-device-descriptor①⓪">device descriptor</a> is not equal
 to <code>0</code> and is the <a data-link-type="dfn" href="#string-descriptor" id="ref-for-string-descriptor④">string descriptor</a> referred to by that index.</p>
-   <p>The <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="get-configuration">Get Configuration</dfn> is a request to the current device configuration
-value, described in in section 9.4.2 of <a data-link-type="biblio" href="#biblio-usb31" title="Universal Serial Bus 3.1 Specification">[USB31]</a>.</p>
-   <p>The <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="set-descriptor">Set Descriptor</dfn> is a request to get the descriptor with specified
-Descriptor Type and Descriptor Index, described in in section 9.4.8 of <a data-link-type="biblio" href="#biblio-usb31" title="Universal Serial Bus 3.1 Specification">[USB31]</a>.</p>
-   <p>The <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="get-descriptor">Get Descriptor</dfn> is a request to get the descriptor with specified
-Descriptor Type and Descriptor Index, described in in section 9.4.3 of <a data-link-type="biblio" href="#biblio-usb31" title="Universal Serial Bus 3.1 Specification">[USB31]</a>.</p>
+   <p>The <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="get-configuration">Get Configuration</dfn> request returns the current device configuration
+value, as described in section 9.4.2 of <a data-link-type="biblio" href="#biblio-usb31" title="Universal Serial Bus 3.1 Specification">[USB31]</a>.</p>
+   <p>The <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="set-descriptor">Set Descriptor</dfn> request writes the descriptor with the specified
+Descriptor Type and Descriptor Index, as described in section 9.4.8 of <a data-link-type="biblio" href="#biblio-usb31" title="Universal Serial Bus 3.1 Specification">[USB31]</a>.</p>
+   <p>The <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="get-descriptor">Get Descriptor</dfn> request reads the descriptor with the specified
+Descriptor Type and Descriptor Index, as described in section 9.4.3 of <a data-link-type="biblio" href="#biblio-usb31" title="Universal Serial Bus 3.1 Specification">[USB31]</a>.</p>
    <p class="note" role="note"><span class="marker">Note:</span> As <a data-link-type="dfn" href="#descriptors" id="ref-for-descriptors②">descriptors</a> of the device stay the same for the most of the time (with
 occasional occurrences of <a data-link-type="dfn" href="#set-descriptor" id="ref-for-set-descriptor">Set Descriptor</a> which might modify the <a data-link-type="dfn" href="#descriptors" id="ref-for-descriptors③">descriptors</a>).
 In order to save the redundant <a data-link-type="dfn" href="#get-descriptor" id="ref-for-get-descriptor③">Get Descriptor</a> traffic to the device, implementations
