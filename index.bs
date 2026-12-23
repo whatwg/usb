@@ -1676,7 +1676,7 @@ The <dfn for=USBDevice method>isochronousTransferIn(|endpointNumber|,
         1. Let |result| be a [=new=] {{USBIsochronousInTransferResult}}.
         1. Let |data| be a [=new=] {{ArrayBuffer}} initialized with |buffer|.
         1. Set |result|.{{USBIsochronousInTransferResult/data}} to a [=new=]
-            {{DataView}} constructed over |buffer|.
+            {{DataView}} constructed over |data|.
         1. For each packet |i| from `0` to <code>|packetLengths|.length - 1</code>:
             1. Let |packet| be a [=new=] {{USBIsochronousInTransferPacket}}.
             1. Let |view| be a [=new=] {{DataView}} over the portion of |data|
