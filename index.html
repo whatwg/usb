@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="2894a7385f38f9e9cfa4a3cb1edc2723c9735b45" name="revision">
+  <meta content="53eaca8545085bcb4b64ba6e24d98bcfd6148dec" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -2406,6 +2406,8 @@ following steps:
      <li data-md>
       <p>If <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this①③">this</a>.<code class="idl"><a data-link-type="idl" href="#dom-usbdevice-opened" id="ref-for-dom-usbdevice-opened③">opened</a></code> is <code>true</code> return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-resolved-with" id="ref-for-a-promise-resolved-with">a promise resolved with</a> <code>undefined</code>.</p>
      <li data-md>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise②">a new promise</a>.</p>
+     <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel②">in parallel</a>.</p>
       <ol>
        <li data-md>
@@ -2446,6 +2448,8 @@ following steps:
       <p>Abort all other algorithms currently running against this device and
 <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#reject" id="ref-for-reject②">reject</a> their associated promises with an "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#aborterror" id="ref-for-aborterror①">AbortError</a></code>"
 <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException⑨">DOMException</a></code>.</p>
+     <li data-md>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise③">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel③">in parallel</a>.</p>
       <ol>
@@ -2522,6 +2526,8 @@ and break.</p>
       <p>If <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this②③">this</a>.<code class="idl"><a data-link-type="idl" href="#dom-usbdevice-opened" id="ref-for-dom-usbdevice-opened⑦">opened</a></code> is not equal to <code>true</code>, return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-rejected-with" id="ref-for-a-promise-rejected-with①⓪">a promise rejected with</a> an "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#invalidstateerror" id="ref-for-invalidstateerror②">InvalidStateError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException①②">DOMException</a></code>.</p>
      <li data-md>
       <p>Let <var>activeConfiguration</var> be the result of <a data-link-type="dfn" href="#find-the-current-configuration" id="ref-for-find-the-current-configuration③">finding the current configuration</a> with <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this②④">this</a>.</p>
+     <li data-md>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise④">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel④">in parallel</a>.</p>
       <ol>
@@ -2606,7 +2612,7 @@ no associated <code class="idl"><a data-link-type="idl" href="https://dom.spec.w
 <code>true</code> and <var>unrestricted</var> is <code>false</code>, return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-rejected-with" id="ref-for-a-promise-rejected-with①②">a promise rejected with</a> a
 "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#securityerror" id="ref-for-securityerror①">SecurityError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException①⑤">DOMException</a></code>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise②">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑤">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel⑤">in parallel</a>.</p>
       <ol>
@@ -2658,7 +2664,7 @@ when invoked, MUST run the following steps:
       <p>If <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this③⑧">this</a>.<code class="idl"><a data-link-type="idl" href="#dom-usbdevice-claimedinterface-slot" id="ref-for-dom-usbdevice-claimedinterface-slot⑥">[[claimedInterface]]</a></code>[<var>interfaceIndex</var>] is <code>false</code>,
 return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-resolved-with" id="ref-for-a-promise-resolved-with④">a promise resolved with</a> <code>undefined</code>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise③">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑥">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel⑥">in parallel</a>.</p>
       <ol>
@@ -2720,7 +2726,7 @@ return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-r
       <p>If <var>alternateIndex</var> is equal to <code>-1</code>, return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-rejected-with" id="ref-for-a-promise-rejected-with①⑥">a promise rejected with</a> a
 "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#notfounderror" id="ref-for-notfounderror⑨">NotFoundError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException②⓪">DOMException</a></code>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise④">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑦">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel⑦">in parallel</a>.</p>
       <ol>
@@ -2765,7 +2771,7 @@ method, when invoked, MUST run the following steps:
       <p>If <a data-link-type="dfn" href="#check-the-validity-of-the-control-transfer-parameters" id="ref-for-check-the-validity-of-the-control-transfer-parameters">check the validity of the control transfer parameters</a> with <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this④⑧">this</a>,
 <var>setup</var>, and <code class="idl"><a data-link-type="idl" href="#dom-usbdirection-in" id="ref-for-dom-usbdirection-in">"in"</a></code> returns a <code class="idl"><a data-link-type="idl" href="https://tc39.github.io/ecma262/#sec-promise-objects" id="ref-for-sec-promise-objects⑤">Promise</a></code>, return that value.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑤">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑧">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel⑧">in parallel</a>.</p>
       <ol>
@@ -2831,7 +2837,7 @@ method, when invoked, MUST run the following steps:
      <li data-md>
       <p><a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy" id="ref-for-dfn-get-buffer-source-copy">Get a copy of the buffer source</a> <var>data</var> and let the result be <var>bytes</var>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑥">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑨">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel⑨">in parallel</a>.</p>
       <ol>
@@ -2892,7 +2898,7 @@ otherwise.</p>
       <p>If <var>endpoint</var> is <code>null</code>, return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-rejected-with" id="ref-for-a-promise-rejected-with①⑦">a promise rejected with</a> a
 "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#notfounderror" id="ref-for-notfounderror①⓪">NotFoundError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException②③">DOMException</a></code>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑦">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①⓪">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel①⓪">in parallel</a>.</p>
       <ol>
@@ -2939,7 +2945,7 @@ method, when invoked, MUST run the following steps:
       <p>If <var>endpoint</var>.<code class="idl"><a data-link-type="idl" href="#dom-usbendpoint-type" id="ref-for-dom-usbendpoint-type">type</a></code> is not equal to
 <code class="idl"><a data-link-type="idl" href="#dom-usbendpointtype-bulk" id="ref-for-dom-usbendpointtype-bulk">"bulk"</a></code> or <code class="idl"><a data-link-type="idl" href="#dom-usbendpointtype-interrupt" id="ref-for-dom-usbendpointtype-interrupt">"interrupt"</a></code>, return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-rejected-with" id="ref-for-a-promise-rejected-with①⑨">a promise rejected with</a> a "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#invalidaccesserror" id="ref-for-invalidaccesserror">InvalidAccessError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException②⑥">DOMException</a></code>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑧">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①①">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel①①">in parallel</a>.</p>
       <ol>
@@ -3011,7 +3017,7 @@ direction).</p>
      <li data-md>
       <p><a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy" id="ref-for-dfn-get-buffer-source-copy①">Get a copy of the buffer source</a> <var>data</var> and let the result be <var>bytes</var>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise⑨">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①②">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel①②">in parallel</a>.</p>
       <ol>
@@ -3073,7 +3079,7 @@ The <dfn class="dfn-paneled idl-code" data-dfn-for="USBDevice" data-dfn-type="me
 <code class="idl"><a data-link-type="idl" href="#dom-usbendpointtype-isochronous" id="ref-for-dom-usbendpointtype-isochronous">"isochronous"</a></code>, return <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-promise-rejected-with" id="ref-for-a-promise-rejected-with②③">a promise rejected with</a> a
 "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#invalidaccesserror" id="ref-for-invalidaccesserror②">InvalidAccessError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException③②">DOMException</a></code>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①⓪">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①③">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel①③">in parallel</a>.</p>
       <ol>
@@ -3163,7 +3169,7 @@ direction).</p>
      <li data-md>
       <p><a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy" id="ref-for-dfn-get-buffer-source-copy②">Get a copy of the buffer source</a> <var>data</var> and let the result be <var>bytes</var>.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①①">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①④">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel①④">in parallel</a>.</p>
       <ol>
@@ -3226,7 +3232,7 @@ following steps:
       <p>If <a data-link-type="dfn" href="#check-if-the-device-is-configured" id="ref-for-check-if-the-device-is-configured①⓪">check if the device is configured</a> with <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#this" id="ref-for-this⑦⓪">this</a> returns a
 <code class="idl"><a data-link-type="idl" href="https://tc39.github.io/ecma262/#sec-promise-objects" id="ref-for-sec-promise-objects①③">Promise</a></code>, return that value.</p>
      <li data-md>
-      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①②">a new promise</a>.</p>
+      <p>Let <var>promise</var> be <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#a-new-promise" id="ref-for-a-new-promise①⑤">a new promise</a>.</p>
      <li data-md>
       <p>Run the following steps <a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel" id="ref-for-in-parallel①⑤">in parallel</a>.</p>
       <ol>
@@ -5613,7 +5619,7 @@ let dfnPanelData = {
 "control-transfer": {"dfnID":"control-transfer","dfnText":"control transfer","external":false,"refSections":[{"refs":[{"id":"ref-for-control-transfer"},{"id":"ref-for-control-transfer①"}],"title":"4.2. WebUSB Device Requests"},{"refs":[{"id":"ref-for-control-transfer②"}],"title":"6. Device Usage"},{"refs":[{"id":"ref-for-control-transfer③"},{"id":"ref-for-control-transfer④"},{"id":"ref-for-control-transfer⑤"},{"id":"ref-for-control-transfer⑥"},{"id":"ref-for-control-transfer⑦"},{"id":"ref-for-control-transfer⑧"},{"id":"ref-for-control-transfer⑨"},{"id":"ref-for-control-transfer①⓪"}],"title":"6.1.2. Methods"},{"refs":[{"id":"ref-for-control-transfer①①"}],"title":"6.2.1. Members"},{"refs":[{"id":"ref-for-control-transfer①②"}],"title":"10.2. Transfers"}],"url":"#control-transfer"},
 "d0b4a948": {"dfnID":"d0b4a948","dfnText":"a promise rejected with","external":true,"refSections":[{"refs":[{"id":"ref-for-a-promise-rejected-with"},{"id":"ref-for-a-promise-rejected-with①"},{"id":"ref-for-a-promise-rejected-with②"}],"title":"5. Device Enumeration"},{"refs":[{"id":"ref-for-a-promise-rejected-with③"},{"id":"ref-for-a-promise-rejected-with④"},{"id":"ref-for-a-promise-rejected-with⑤"}],"title":"6.1. The USBDevice Interface"},{"refs":[{"id":"ref-for-a-promise-rejected-with⑥"},{"id":"ref-for-a-promise-rejected-with⑦"},{"id":"ref-for-a-promise-rejected-with⑧"},{"id":"ref-for-a-promise-rejected-with⑨"},{"id":"ref-for-a-promise-rejected-with①⓪"},{"id":"ref-for-a-promise-rejected-with①①"},{"id":"ref-for-a-promise-rejected-with①②"},{"id":"ref-for-a-promise-rejected-with①③"},{"id":"ref-for-a-promise-rejected-with①④"},{"id":"ref-for-a-promise-rejected-with①⑤"},{"id":"ref-for-a-promise-rejected-with①⑥"},{"id":"ref-for-a-promise-rejected-with①⑦"},{"id":"ref-for-a-promise-rejected-with①⑧"},{"id":"ref-for-a-promise-rejected-with①⑨"},{"id":"ref-for-a-promise-rejected-with②⓪"},{"id":"ref-for-a-promise-rejected-with②①"},{"id":"ref-for-a-promise-rejected-with②②"},{"id":"ref-for-a-promise-rejected-with②③"},{"id":"ref-for-a-promise-rejected-with②④"},{"id":"ref-for-a-promise-rejected-with②⑤"}],"title":"6.1.2. Methods"},{"refs":[{"id":"ref-for-a-promise-rejected-with②⑥"},{"id":"ref-for-a-promise-rejected-with②⑦"},{"id":"ref-for-a-promise-rejected-with②⑧"},{"id":"ref-for-a-promise-rejected-with②⑨"},{"id":"ref-for-a-promise-rejected-with③⓪"},{"id":"ref-for-a-promise-rejected-with③①"},{"id":"ref-for-a-promise-rejected-with③②"},{"id":"ref-for-a-promise-rejected-with③③"},{"id":"ref-for-a-promise-rejected-with③④"}],"title":"6.2. The USBControlTransferParameters Dictionary"}],"url":"https://webidl.spec.whatwg.org/#a-promise-rejected-with"},
 "d25dfb2c": {"dfnID":"d25dfb2c","dfnText":"AbortError","external":true,"refSections":[{"refs":[{"id":"ref-for-aborterror"}],"title":"6.1. The USBDevice Interface"},{"refs":[{"id":"ref-for-aborterror①"},{"id":"ref-for-aborterror②"}],"title":"6.1.2. Methods"}],"url":"https://webidl.spec.whatwg.org/#aborterror"},
-"dacde8b5": {"dfnID":"dacde8b5","dfnText":"a new promise","external":true,"refSections":[{"refs":[{"id":"ref-for-a-new-promise"},{"id":"ref-for-a-new-promise①"}],"title":"5. Device Enumeration"},{"refs":[{"id":"ref-for-a-new-promise②"},{"id":"ref-for-a-new-promise③"},{"id":"ref-for-a-new-promise④"},{"id":"ref-for-a-new-promise⑤"},{"id":"ref-for-a-new-promise⑥"},{"id":"ref-for-a-new-promise⑦"},{"id":"ref-for-a-new-promise⑧"},{"id":"ref-for-a-new-promise⑨"},{"id":"ref-for-a-new-promise①⓪"},{"id":"ref-for-a-new-promise①①"},{"id":"ref-for-a-new-promise①②"}],"title":"6.1.2. Methods"}],"url":"https://webidl.spec.whatwg.org/#a-new-promise"},
+"dacde8b5": {"dfnID":"dacde8b5","dfnText":"a new promise","external":true,"refSections":[{"refs":[{"id":"ref-for-a-new-promise"},{"id":"ref-for-a-new-promise①"}],"title":"5. Device Enumeration"},{"refs":[{"id":"ref-for-a-new-promise②"},{"id":"ref-for-a-new-promise③"},{"id":"ref-for-a-new-promise④"},{"id":"ref-for-a-new-promise⑤"},{"id":"ref-for-a-new-promise⑥"},{"id":"ref-for-a-new-promise⑦"},{"id":"ref-for-a-new-promise⑧"},{"id":"ref-for-a-new-promise⑨"},{"id":"ref-for-a-new-promise①⓪"},{"id":"ref-for-a-new-promise①①"},{"id":"ref-for-a-new-promise①②"},{"id":"ref-for-a-new-promise①③"},{"id":"ref-for-a-new-promise①④"},{"id":"ref-for-a-new-promise①⑤"}],"title":"6.1.2. Methods"}],"url":"https://webidl.spec.whatwg.org/#a-new-promise"},
 "data-stage": {"dfnID":"data-stage","dfnText":"data stage","external":false,"refSections":[{"refs":[{"id":"ref-for-data-stage"}],"title":"6.1.2. Methods"},{"refs":[{"id":"ref-for-data-stage①"}],"title":"9. Terminology"}],"url":"#data-stage"},
 "dbf8e074": {"dfnID":"dbf8e074","dfnText":"PermissionStatus","external":true,"refSections":[{"refs":[{"id":"ref-for-dom-permissionstatus"}],"title":"8.2. Permission API"}],"url":"https://w3c.github.io/permissions/#dom-permissionstatus"},
 "dca2de17": {"dfnID":"dca2de17","dfnText":"DOMException","external":true,"refSections":[{"refs":[{"id":"ref-for-idl-DOMException"},{"id":"ref-for-idl-DOMException①"}],"title":"5. Device Enumeration"},{"refs":[{"id":"ref-for-idl-DOMException②"},{"id":"ref-for-idl-DOMException③"},{"id":"ref-for-idl-DOMException④"},{"id":"ref-for-idl-DOMException⑤"}],"title":"6.1. The USBDevice Interface"},{"refs":[{"id":"ref-for-idl-DOMException⑥"},{"id":"ref-for-idl-DOMException⑦"},{"id":"ref-for-idl-DOMException⑧"},{"id":"ref-for-idl-DOMException⑨"},{"id":"ref-for-idl-DOMException①⓪"},{"id":"ref-for-idl-DOMException①①"},{"id":"ref-for-idl-DOMException①②"},{"id":"ref-for-idl-DOMException①③"},{"id":"ref-for-idl-DOMException①④"},{"id":"ref-for-idl-DOMException①⑤"},{"id":"ref-for-idl-DOMException①⑥"},{"id":"ref-for-idl-DOMException①⑦"},{"id":"ref-for-idl-DOMException①⑧"},{"id":"ref-for-idl-DOMException①⑨"},{"id":"ref-for-idl-DOMException②⓪"},{"id":"ref-for-idl-DOMException②①"},{"id":"ref-for-idl-DOMException②②"},{"id":"ref-for-idl-DOMException②③"},{"id":"ref-for-idl-DOMException②④"},{"id":"ref-for-idl-DOMException②⑤"},{"id":"ref-for-idl-DOMException②⑥"},{"id":"ref-for-idl-DOMException②⑦"},{"id":"ref-for-idl-DOMException②⑧"},{"id":"ref-for-idl-DOMException②⑨"},{"id":"ref-for-idl-DOMException③⓪"},{"id":"ref-for-idl-DOMException③①"},{"id":"ref-for-idl-DOMException③②"},{"id":"ref-for-idl-DOMException③③"},{"id":"ref-for-idl-DOMException③④"},{"id":"ref-for-idl-DOMException③⑤"},{"id":"ref-for-idl-DOMException③⑥"},{"id":"ref-for-idl-DOMException③⑦"}],"title":"6.1.2. Methods"},{"refs":[{"id":"ref-for-idl-DOMException③⑧"},{"id":"ref-for-idl-DOMException③⑨"},{"id":"ref-for-idl-DOMException④⓪"},{"id":"ref-for-idl-DOMException④①"},{"id":"ref-for-idl-DOMException④②"},{"id":"ref-for-idl-DOMException④③"},{"id":"ref-for-idl-DOMException④④"},{"id":"ref-for-idl-DOMException④⑤"},{"id":"ref-for-idl-DOMException④⑥"}],"title":"6.2. The USBControlTransferParameters Dictionary"}],"url":"https://webidl.spec.whatwg.org/#idl-DOMException"},
