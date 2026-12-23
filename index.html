@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="53eaca8545085bcb4b64ba6e24d98bcfd6148dec" name="revision">
+  <meta content="299aa391d0d0ac71c36fabcb40af2ed528eba68d" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -3101,7 +3101,7 @@ run the following steps:</p>
           <p>Let <var>data</var> be a <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#new" id="ref-for-new①⓪">new</a> <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-ArrayBuffer" id="ref-for-idl-ArrayBuffer②">ArrayBuffer</a></code> initialized with <var>buffer</var>.</p>
          <li data-md>
           <p>Set <var>result</var>.<code class="idl"><a data-link-type="idl" href="#dom-usbisochronousintransferresult-data" id="ref-for-dom-usbisochronousintransferresult-data">data</a></code> to a <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#new" id="ref-for-new①①">new</a>
-<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DataView" id="ref-for-idl-DataView⑧">DataView</a></code> constructed over <var>buffer</var>.</p>
+<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DataView" id="ref-for-idl-DataView⑧">DataView</a></code> constructed over <var>data</var>.</p>
          <li data-md>
           <p>For each packet <var>i</var> from <code>0</code> to <code><var>packetLengths</var>.length - 1</code>:</p>
           <ol>
