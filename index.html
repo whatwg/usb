@@ -4,9 +4,9 @@
   <title>WebUSB API</title>
   <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
-  <meta content="Bikeshed version 72f7cb655, updated Mon Dec 21 23:24:34 2026 +0000" name="generator">
+  <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="57092dde7bbaa8a0b1449b269c1bbd324e940ce8" name="revision">
+  <meta content="11c433d8d1ee286171e02ca6da3b4e0e7a4a4605" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -962,7 +962,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
   <div class="head">
    <h1 class="no-ref p-name" id="title">WebUSB API</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-12-22">22 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-23">23 December 2026</time></p>
    <div data-fill-with="spec-metadata">
     <dl>
      <dt>This version:
@@ -1691,8 +1691,8 @@ MUST run the following steps:
      <li data-md>
       <p><a data-link-type="dfn" href="https://w3c.github.io/permissions/#dfn-request-permission-to-use" id="ref-for-dfn-request-permission-to-use">Request permission to use</a> the following descriptor,</p>
 <pre class="highlight" data-language="javascript">{
-  name: "usb"
-  filters: <var>options</var>.<a data-link-type="idl" href="#dom-usbdevicerequestoptions-filters" id="ref-for-dom-usbdevicerequestoptions-filters">filters</a>
+  name: "usb",
+  filters: <var>options</var>.<a data-link-type="idl" href="#dom-usbdevicerequestoptions-filters" id="ref-for-dom-usbdevicerequestoptions-filters">filters</a>,
   exclusionFilters: <var>options</var>.<a data-link-type="idl" href="#dom-usbdevicerequestoptions-exclusionfilters" id="ref-for-dom-usbdevicerequestoptions-exclusionfilters">exclusionFilters</a>
 }
 </pre>
