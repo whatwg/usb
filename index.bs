@@ -1492,7 +1492,8 @@ method, when invoked, MUST run the following steps:
         received in response to this transfer.
     1. [=Queue a global task=] on the [=USB task source=] given |global| to
         run the following steps:
-        1. Let |bytesTransferred| be the number of bytes written to |buffer|.
+        1. Let |bytesTransferred| be 0 if |length| is 0, and the number of
+            bytes written to |buffer| otherwise.
         1. Let |result| be a [=new=] {{USBInTransferResult}}.
         1. If data was received from the device, create a [=new=]
             {{ArrayBuffer}} containing the first |bytesTransferred| bytes of
@@ -1520,7 +1521,9 @@ method, when invoked, MUST run the following steps:
     {{Promise}}, return that value.
 1. If [=check the validity of the control transfer parameters=] with [=this=],
     |setup|, and {{"out"}} returns a {{Promise}}, return that value.
-1. [=Get a copy of the buffer source=] |data| and let the result be |bytes|.
+1. Let |bytes| be an empty [=byte sequence=].
+1. If |data| is not missing, set |bytes| to the result of
+    [=get a copy of the buffer source|getting a copy of the buffer source=] |data|.
 1. Let |promise| be [=a new promise=].
 1. Run the following steps [=in parallel=].
     1. Issue a [=control transfer=] to [=this=] with the [=setup packet=]
