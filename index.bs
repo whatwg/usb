@@ -2598,8 +2598,8 @@ defined as follows:
     {{USBPermissionStorage}}, defined as:
     <xmp class="idl">
       dictionary AllowedUSBDevice {
-        required octet vendorId;
-        required octet productId;
+        required unsigned short vendorId;
+        required unsigned short productId;
         DOMString serialNumber;
       };
 
