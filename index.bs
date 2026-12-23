@@ -2432,8 +2432,8 @@ slots</a> described in the following table:
     The <dfn constructor for=USBEndpoint>USBEndpoint(|alternate|, |endpointNumber|, |direction|)</dfn>
     constructor MUST, when called, perform the following steps:
     1. Set <a>this</a>.{{USBEndpoint/[[alternateInterface]]}} to |alternate|.
-    1. Set |endpointAddress| to <code>|endpointNumber| | 0x80</code>
-        If |direction| is {{USBDirection/"in"}}, and |endpointNumber| otherwise.
+    1. Let |endpointAddress| be <code>|endpointNumber| | 0x80</code>
+        if |direction| is {{USBDirection/"in"}}, and |endpointNumber| otherwise.
     1. Set <a>this</a>.{{USBEndpoint/[[endpointAddress]]}} to |endpointAddress|.
 </div>
 
