@@ -2286,13 +2286,16 @@ slots</a> described in the following table:
             increment |index| by 1 and continue.
         1. if <code>bAlternateSetting</code> of |descriptor| is not equal |alternateSetting|,
             increment |index| by 1 and continue.
-        1. If <code>bNumEndpoints</code> is equal to 0, return |endpointDescriptors|.
         1. Let |numEndpoints| be <code>bNumEndpoints</code> of |descriptor|.
-        1. Let |indexEndpoints| be 0.
-        1. Let |offset| be |index| + 1
-        1. While |indexEndpoints| is less than |numEndpoints|:
-            1. <a>Append</a> |descriptors|[|indexEndpoints| + |offset|] to |endpointDescriptors|.
-            1. Increment |indexEndpoints| by 1.
+        1. Increment |index| by 1.
+        1. While |index| is less than the <a>size</a> of |descriptors| and the <a>size</a> of
+            |endpointDescriptors| is less than |numEndpoints|:
+            1. Let |candidate| be |descriptors|[|index|].
+            1. If <code>bDescriptorType</code> of |candidate| is equal to <code>INTERFACE</code>,
+                break.
+            1. If <code>bDescriptorType</code> of |candidate| is equal to <code>ENDPOINT</code>,
+                <a>append</a> |candidate| to |endpointDescriptors|.
+            1. Increment |index| by 1.
         1. Return |endpointDescriptors|.
 </div>
 
