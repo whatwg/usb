@@ -1049,8 +1049,8 @@ slots</a> described in the following table:
     1. Let |configurationIndex| be 0.
     1. Let |configurationDescriptors| be an <a>empty</a> <a>list</a>.
     1. While |configurationIndex| is less than |numConfigurations|:
-        1. Let |descriptors| be the a list of <a>descriptors</a>
-            by performing <a>Get Descriptor</a> with
+        1. Let |descriptors| be the list of <a>descriptors</a>
+            obtained by performing <a>Get Descriptor</a> with
             <code>DescriptorType</code> set to <code>CONFIGURATION</code> and
             <code>DescriptorIndex</code> set to |configurationIndex|.
         1. If the <code>bDescriptorType</code> of the |descriptors|[0] is equal to <code>CONFIGURATION</code>,
@@ -1949,12 +1949,12 @@ slots</a> described in the following table:
     1. Let |numConfigurations| be <code>bNumConfigurations</code> of |deviceDescriptor|.
     1. Let |configurationIndex| be 0.
     1. While |configurationIndex| is less than |numConfigurations|:
-        1. Let |descriptors| be the a list of <a>descriptors</a>
-            by performing <a>Get Descriptor</a> with
+        1. Let |descriptors| be the list of <a>descriptors</a>
+            obtained by performing <a>Get Descriptor</a> with
             <code>DescriptorType</code> set to <code>CONFIGURATION</code> and
             <code>DescriptorIndex</code> set to |configurationIndex|.
         1. If <code>bDescriptorType</code> of |descriptors|[0] is equal to <code>CONFIGURATION</code> and
-            <code>bConfigurationValue</code> of |descriptors| is equal to |configurationValue|, return
+            <code>bConfigurationValue</code> of |descriptors|[0] is equal to |configurationValue|, return
             |descriptors|.
         1. Increment |configurationIndex| by 1.
     1. Return <a>empty</a> result.
