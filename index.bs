@@ -101,8 +101,8 @@ code running in the sandboxed web environment does not.
 
 ## Web Drivers ## {#app-drivers}
 
-The composablity of the web allows a new ecosystem of hardware support to be
-built entirely from web technology. Taking 3D printers an example, imagine that
+The composability of the web allows a new ecosystem of hardware support to be
+built entirely from web technology. Taking 3D printers as an example, imagine that
 a site hosting 3D object designs wants to integrate printing directly into their
 page. The web supports 2D printing but there is no API for the 3D variety. If
 manufacturers host embeddable pages that use the WebUSB API to send data to
@@ -171,14 +171,14 @@ devices have been designed to trust the host they are connected to and so the
 host is the traditional guardian of access to the capabilities a device
 provides. In the development of this specification two possibilities were
 considered. First, the UA could notify the device of the origin from which a
-request originated. This would be similar to the <code>Referrer</code> header
-included in HTTP request. The difficulty of this approach is that it places
+request originated. This would be similar to the <code>Referer</code> header
+included in an HTTP request. The difficulty of this approach is that it places
 the burden of access control on the device. Devices often have very limited
 processing and storage capabilities and so an effort was made to limit the
 amount of work necessary on the part of the device.
 
 The approach initially chosen during drafting of this specification was to
-instead require that the UA control access though a mechanism similiar to
+instead require that the UA control access through a mechanism similar to
 [[CORS]]. The device could provide the UA with a set of static data structures
 defining a set of origins that are allowed to connect to it. To support a
 transition period for existing devices it was proposed that information about
@@ -1258,7 +1258,7 @@ following steps:
         device.
     1. [=Queue a global task=] on the [=USB task source=] given |global| to run
         the following steps:
-        1. If the platform-specfic steps above failed for any reason [=reject=]
+        1. If the platform-specific steps above failed for any reason [=reject=]
             |promise| with a "{{NetworkError}}" {{DOMException}} and abort
             these steps.
         1. Set [=this=].{{USBDevice/opened}} to `true`.
@@ -2274,17 +2274,17 @@ slots</a> described in the following table:
 <div algorithm="find a list of endpoint descriptors">
     To <dfn>find a list of endpoint descriptors</dfn> with the given |alternateSetting|
     , |interfaceNumber|, and |configurationValue|, perform the following steps:
-    1. Let |descriptors| as a result of <a>finding a list of descriptors for a configuration</a>
+    1. Let |descriptors| be the result of <a>finding a list of descriptors for a configuration</a>
         with |configurationValue|.
-    1. Let |endpointDescriptors| as an empty <a>list</a>.
+    1. Let |endpointDescriptors| be an empty <a>list</a>.
     1. Let |index| be 0.
     1. While |index| is less than the <a>size</a> of |descriptors|:
         1. Let |descriptor| be |descriptors|[|index|].
         1. If <code>bDescriptorType</code> of |descriptor| is not equal to <code>INTERFACE</code>,
             increment |index| by 1 and continue.
-        1. if <code>bInterfaceNumber</code> of |descriptor| is not equal |interfaceNumber|,
+        1. If <code>bInterfaceNumber</code> of |descriptor| is not equal to |interfaceNumber|,
             increment |index| by 1 and continue.
-        1. if <code>bAlternateSetting</code> of |descriptor| is not equal |alternateSetting|,
+        1. If <code>bAlternateSetting</code> of |descriptor| is not equal to |alternateSetting|,
             increment |index| by 1 and continue.
         1. If <code>bNumEndpoints</code> is equal to 0, return |endpointDescriptors|.
         1. Let |numEndpoints| be <code>bNumEndpoints</code> of |descriptor|.
