@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/webusb" rel="canonical">
-  <meta content="b5223ad3d5928624607a423c664fae41551dbb96" name="revision">
+  <meta content="4f0ede1c6c99153e648f6d2fea59ff4b526a59b9" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -962,7 +962,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
   <div class="head">
    <h1 class="no-ref p-name" id="title">WebUSB API</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-12-28">28 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-29">29 December 2026</time></p>
    <div data-fill-with="spec-metadata">
     <dl>
      <dt>This version:
@@ -1160,8 +1160,8 @@ between the browser and the hardware. These native extensions add a barrier to
 entry and may expose the user to security vulnerabilities in a way that that
 code running in the sandboxed web environment does not.</p>
    <h3 class="heading settled" data-level="2.2" id="app-drivers"><span class="secno">2.2. </span><span class="content">Web Drivers</span><a class="self-link" href="#app-drivers"></a></h3>
-   <p>The composablity of the web allows a new ecosystem of hardware support to be
-built entirely from web technology. Taking 3D printers an example, imagine that
+   <p>The composability of the web allows a new ecosystem of hardware support to be
+built entirely from web technology. Taking 3D printers as an example, imagine that
 a site hosting 3D object designs wants to integrate printing directly into their
 page. The web supports 2D printing but there is no API for the 3D variety. If
 manufacturers host embeddable pages that use the WebUSB API to send data to
@@ -1218,13 +1218,13 @@ devices have been designed to trust the host they are connected to and so the
 host is the traditional guardian of access to the capabilities a device
 provides. In the development of this specification two possibilities were
 considered. First, the UA could notify the device of the origin from which a
-request originated. This would be similar to the <code>Referrer</code> header
-included in HTTP request. The difficulty of this approach is that it places
+request originated. This would be similar to the <code>Referer</code> header
+included in an HTTP request. The difficulty of this approach is that it places
 the burden of access control on the device. Devices often have very limited
 processing and storage capabilities and so an effort was made to limit the
 amount of work necessary on the part of the device.</p>
    <p>The approach initially chosen during drafting of this specification was to
-instead require that the UA control access though a mechanism similiar to
+instead require that the UA control access through a mechanism similar to
 <a data-link-type="biblio" href="#biblio-cors" title="Cross-Origin Resource Sharing">[CORS]</a>. The device could provide the UA with a set of static data structures
 defining a set of origins that are allowed to connect to it. To support a
 transition period for existing devices it was proposed that information about
@@ -2418,7 +2418,7 @@ device.</p>
 the following steps:</p>
         <ol>
          <li data-md>
-          <p>If the platform-specfic steps above failed for any reason <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#reject" id="ref-for-reject①">reject</a>
+          <p>If the platform-specific steps above failed for any reason <a data-link-type="dfn" href="https://webidl.spec.whatwg.org/#reject" id="ref-for-reject①">reject</a>
 <var>promise</var> with a "<code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#networkerror" id="ref-for-networkerror">NetworkError</a></code>" <code class="idl"><a data-link-type="idl" href="https://webidl.spec.whatwg.org/#idl-DOMException" id="ref-for-idl-DOMException⑦">DOMException</a></code> and abort
 these steps.</p>
          <li data-md>
@@ -3818,10 +3818,10 @@ slots</a> described in the following table:</p>
 
     <ol>
      <li data-md>
-      <p>Let <var>descriptors</var> as a result of <a data-link-type="dfn" href="#find-a-list-of-descriptors-for-a-configuration" id="ref-for-find-a-list-of-descriptors-for-a-configuration②">finding a list of descriptors for a configuration</a>
+      <p>Let <var>descriptors</var> be the result of <a data-link-type="dfn" href="#find-a-list-of-descriptors-for-a-configuration" id="ref-for-find-a-list-of-descriptors-for-a-configuration②">finding a list of descriptors for a configuration</a>
 with <var>configurationValue</var>.</p>
      <li data-md>
-      <p>Let <var>endpointDescriptors</var> as an empty <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#list" id="ref-for-list①">list</a>.</p>
+      <p>Let <var>endpointDescriptors</var> be an empty <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#list" id="ref-for-list①">list</a>.</p>
      <li data-md>
       <p>Let <var>index</var> be 0.</p>
      <li data-md>
@@ -3833,10 +3833,10 @@ with <var>configurationValue</var>.</p>
         <p>If <code>bDescriptorType</code> of <var>descriptor</var> is not equal to <code>INTERFACE</code>,
 increment <var>index</var> by 1 and continue.</p>
        <li data-md>
-        <p>if <code>bInterfaceNumber</code> of <var>descriptor</var> is not equal <var>interfaceNumber</var>,
+        <p>If <code>bInterfaceNumber</code> of <var>descriptor</var> is not equal to <var>interfaceNumber</var>,
 increment <var>index</var> by 1 and continue.</p>
        <li data-md>
-        <p>if <code>bAlternateSetting</code> of <var>descriptor</var> is not equal <var>alternateSetting</var>,
+        <p>If <code>bAlternateSetting</code> of <var>descriptor</var> is not equal to <var>alternateSetting</var>,
 increment <var>index</var> by 1 and continue.</p>
        <li data-md>
         <p>If <code>bNumEndpoints</code> is equal to 0, return <var>endpointDescriptors</var>.</p>
