@@ -2478,7 +2478,7 @@ slots</a> described in the following table:
   };
 </xmp>
 
-This specification relies on a <a href="https://raw.githubusercontent.com/whatwg/usb/main/blocklist.txt">blocklist.txt</a>
+This specification relies on a <a href="https://usb.spec.whatwg.org/blocklist.txt">blocklist.txt</a>
 file in this repository to restrict the set of devices a website can access.
 
 The result of <dfn>parsing the blocklist</dfn> at a {{URL}} |url| is a [=list=]
@@ -2510,7 +2510,7 @@ of {{USBBlocklistEntry}} objects produced by the following algorithm:
   1. Return |blocklist|.
 
 The <dfn>USB blocklist</dfn> is the result of [=parsing the blocklist=] at
-<a href="https://raw.githubusercontent.com/whatwg/usb/main/blocklist.txt">https://raw.githubusercontent.com/whatwg/usb/main/blocklist.txt</a>.
+<a href="https://usb.spec.whatwg.org/blocklist.txt">https://usb.spec.whatwg.org/blocklist.txt</a>.
 The UA should re-fetch the blocklist periodically, but it’s unspecified how
 often.
 
