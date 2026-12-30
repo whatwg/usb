@@ -1417,7 +1417,7 @@ when invoked, MUST run the following steps:
     return [=a promise resolved with=] `undefined`.
 1. Let |promise| be [=a new promise=].
 1. Run the following steps [=in parallel=].
-    1. Perform the necessary platform-specific steps to reliquish exclusive
+    1. Perform the necessary platform-specific steps to relinquish exclusive
         control over |interfaces|[|interfaceIndex|].
     1. [=Queue a global task=] on the [=USB task source=] given |global| to run
         the following steps:
