@@ -705,7 +705,7 @@ the UA MUST run the following steps:
 
   1. Let |vendorId| and |productId| be |device|'s <a>vendor ID</a> and
      <a>product ID</a>.
-  2. Let |serialNumber| be |device|'s if it has one, otherwise
+  2. Let |serialNumber| be |device|'s <a>serial number</a> if it has one, otherwise
      <code>undefined</code>.
   3. Search for an element |allowedDevice| in
      <code>|storage|.{{USBPermissionStorage/allowedDevices}}</code> where:
